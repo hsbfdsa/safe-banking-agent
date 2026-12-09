@@ -22,3 +22,19 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+# 빌드 결과물: 소스에서 언제든 다시 만들 수 있으니 올리지 않음
+build/
+out/
+.gradle/
+
+# IntelliJ 설정: 사람마다 다른 개인 설정
+.idea/
+*.iml
+
+# 맥이 자동으로 만드는 파일
+.DS_Store
+
+# 비밀값: 절대 올리면 안 됨 (DB 비밀번호, API 키)
+.env
+*.env.local
