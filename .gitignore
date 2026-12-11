@@ -27,6 +27,7 @@ replay_pid*
 build/
 out/
 .gradle/
+gradle-wrapper.jar
 
 # IntelliJ 설정: 사람마다 다른 개인 설정
 .idea/
