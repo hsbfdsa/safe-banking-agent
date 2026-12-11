@@ -1,0 +1,15 @@
+services:
+  db:
+    image: postgres:16
+    container_name: sba-db
+    environment:
+      POSTGRES_DB: banking
+      POSTGRES_USER: seungbeom
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - bank:/var/lib/postgresql/data
+
+volumes:
+  bank:
